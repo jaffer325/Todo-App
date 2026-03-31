@@ -44,16 +44,16 @@
 
                     <input  class="inp" type="password" name="pwd" required placeholder="Enter Password">
                 </div>
-                <div class="field d-flex justify-content-center my-1">
-                     <button  class="bg-dark text-white px-2 py-1 rounded-2"  type="submit">Sign-up</button>
-                </div>
-                <div class="line"></div>
-
-                <div class="field">
-                    <b style="margin-left:130px;">Already have an account?</b>
-                    <br>
-                    <a class="anc"href="{% url 'login'%}">Login</a>
-                </div>
+                 <div class="field">
+            <input class="submit-button" type="submit" value="SignUp" />
+          </div>
+          
+<hr class="border-white">
+          <div class="line "></div>
+          <div class="field d-flex justify-content-center flex-column">
+            <b class="text-white ">Already have an account? </b>
+            <a class="text-white text-decoration-none text-center" href="{% url 'login' %}">Login</a>
+          </div>
 
 
 

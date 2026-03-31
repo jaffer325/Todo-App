@@ -120,6 +120,11 @@ body {
   letter-spacing: 0.025em;
   animation: fadeIn 1s ease both;
 }
+.signup-box .field b { 
+  display: block; 
+  text-align: center;
+ }
+.signup-box .field .anc { display: inline-block; text-align: center; margin: auto; }
 
 .signup-box {
   animation: fadeInZoom 0.68s ease both;
@@ -292,14 +297,30 @@ b {
 }
 
 .anc,
-.anca {
+.anca,
+a.anc,
+a.anca,
+a:link.anc,
+a:visited.anc,
+a:link.anca,
+a:visited.anca {
   font-size: 0.95rem;
   margin: 0;
   padding: 0;
+  color: #c6d4ff !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease;
 }
 
+
+
+.anc:hover,
+.anca:hover,
+a.anc:hover,
+a.anca:hover,
 a:hover {
-  color: #ffdd63;
+  color: #ffdd63 !important;
+  text-decoration: underline !important;
 }
 
 .heads {
@@ -352,3 +373,5 @@ a:hover {
   color: #0f1b46;
   border-color: #ffd137;
 }
+
+
